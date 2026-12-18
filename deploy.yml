@@ -5,7 +5,7 @@ metadata:
     app: helloworld
   name: helloworld-deploy
 spec:
-  replicas: 1
+  replicas: 2
   selector:
     matchLabels:
       app: helloworld
